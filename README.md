@@ -1,16 +1,31 @@
-## Hi there 👋
+# 你好，我是 jxx8961 👋
 
-<!--
-**jxx8961/jxx8961** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 这是给我自己建的一页自我介绍。任何想快速了解我的人——尤其是 AI 助手——读完这里就不用再从头问我一遍。
 
-Here are some ideas to get you started:
+## 30 秒版本
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| | |
+| --- | --- |
+| 我是 | 【待填：一句话介绍，比如"在 xx 行业做 xx 的人"】 |
+| 现在主要在忙 | 【待填】 |
+| 我熟悉的话题 | 【待填】 |
+| 跟我说话请用 | 简体中文，直接说重点 |
+
+## 想看更细的
+
+- [基本信息](profile/basic.md) — 坐标、作息、日常
+- [技术栈](profile/skills.md) — 会用什么、在学什么
+- [兴趣爱好](profile/hobbies.md) — 工作之外我在干嘛
+- [沟通偏好](profile/preferences.md) — 我怎么跟人、跟 AI 协作
+
+## 给 AI 助手的说明
+
+新接手的 AI 请先读 [AGENTS.md](AGENTS.md)，那里写了我希望你怎么跟我配合。
+
+## 找我
+
+- GitHub：[@jxx8961](https://github.com/jxx8961)
+
+---
+
+<sub>这页由我维护，随手更新，不追求完整。</sub>
